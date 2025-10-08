@@ -1,0 +1,6 @@
+@CircuitBreakerLearning_HostAddress = http://localhost:5111
+
+GET {{CircuitBreakerLearning_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
